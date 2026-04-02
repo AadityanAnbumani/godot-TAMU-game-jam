@@ -10,6 +10,34 @@ config_version=5
 
 [application]
 
-config/name="TAMU game jam"
-config/features=PackedStringArray("4.4", "Forward Plus")
-config/icon="res://assets/icon.svg"
+config/name="godot-TAMU-game-jam"
+run/main_scene="res://Scenes/gameNode.tscn"
+config/features=PackedStringArray("4.6", "Forward Plus")
+config/icon="res://icon.svg"
+
+[autoload]
+
+Global="*uid://di7p6jqsgiqp6"
+NewScript="*uid://dhlhsusiug5le"
+
+[global_group]
+
+era1_shapes=""
+era2_shapes=""
+
+[input]
+
+Left_click={
+"deadzone": 0.2,
+"events": [Object(InputEventMouseButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"button_mask":1,"position":Vector2(651, 23),"global_position":Vector2(663, 83),"factor":1.0,"button_index":1,"canceled":false,"pressed":true,"double_click":false,"script":null)
+]
+}
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+common/physics_interpolation=true
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
